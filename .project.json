@@ -1,0 +1,54 @@
+{
+	"Credential": "cf",
+	"Template": {
+		"Id": "@ext-mdkvsc-npm-dev/generator-mdk",
+		"Name": "List Detail",
+		"Version": "0.0.1"
+	},
+	"CF": {
+		"Target": "https://api.cf.us10-001.hana.ondemand.com",
+		"Organization": "cf5ee3e0-2668-42f4-8e86-1eca38346454",
+		"Space": "68c527e6-5935-40d0-97f8-6d40cca30225",
+		"Deploy": {
+			"Description": "",
+			"WebClient": {
+				"Runtime": "",
+				"URL": ""
+			},
+			"Destination": [
+				{
+					"CF": "",
+					"MDK": "com.sap.edm.sampleservice.v4",
+					"URL": ""
+				}
+			]
+		}
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/cf5ee3e0-2668-42f4-8e86-1eca38346454/space/68c527e6-5935-40d0-97f8-6d40cca30225",
+		"AppId": "testapp1",
+		"Destination": [
+			"com.sap.edm.sampleservice.v4"
+		]
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=testapp1&ClientId=d9ac7217-0f75-4142-ae75-c0d0acf7620b&ServerUrl=https://704a25bctrial-dev-testapp1.cfapps.us10-001.hana.ondemand.com&SapCloudPlatformEndpoint=https://704a25bctrial-dev-testapp1.cfapps.us10-001.hana.ondemand.com&AuthorizationEndpointUrl=https://704a25bctrial-dev-testapp1.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://704a25bctrial-dev-testapp1.cfapps.us10-001.hana.ondemand.com&TokenUrl=https://704a25bctrial-dev-testapp1.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/token&multiUser=false"
+	},
+	"LCAP": {
+		"FullName": "",
+		"Service": [],
+		"sourceTemplate": {
+			"id": "html5moduletemplates.basicSAPUI5ApplicationProjectModule",
+			"version": "1.40.12"
+		}
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true,
+		"Platform": "iOS & Android"
+	}
+}
